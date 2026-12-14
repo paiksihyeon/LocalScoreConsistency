@@ -1,0 +1,16 @@
+{
+  "processed_root": "/absolute/path/to/processed",
+  "legacy_fold_root": null,
+  "datasets": [
+    "MeiweiPCB_AD",
+    "PCBBank_AD",
+    "VisAPCB_AD",
+    "PCB_Soldering_Defect_AD",
+    "RobustAD_PCB_AD",
+    "VIADUCT_PCB_AD"
+  ],
+  "protocol": "pcb-development-pool-fixed-test-repeated-5fold-v1",
+  "legacy_datasets": ["MeiweiPCB_AD", "PCBBank_AD", "VisAPCB_AD"],
+  "repetition_seeds": [0, 1, 2],
+  "folds": 5
+}

@@ -1,0 +1,37 @@
+# Experimental results
+results/
+
+# Local configuration and compatibility source
+/configs/datasets.local.json
+/relative_defect_score.py
+
+# Datasets and checkpoints
+data/
+datasets/
+weights/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Caches and logs
+cache/
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+
+# Local settings
+.env
+.vscode/
+.idea/

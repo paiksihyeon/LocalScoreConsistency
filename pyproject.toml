@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "relative-defect-score"
+version = "0.1.0"
+description = "Relative Defect Score for patch-level anomaly maps"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [
+  {name = "Gyu-Il Kim"},
+  {name = "Si-Hyeon Paik"},
+  {name = "Mohd Asyraf Zulkifley"},
+  {name = "Jaesung Lee"}
+]
+dependencies = [
+  "torch", "torchvision", "numpy", "scipy", "scikit-learn",
+  "Pillow", "faiss-cpu", "timm", "tqdm"
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
